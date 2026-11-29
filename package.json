@@ -1,28 +1,34 @@
 {
-  "name": "@kiln-js/adapter-node",
-  "version": "0.4.4",
-  "description": "Node.js production server for the Kiln framework",
-  "license": "MIT",
-  "type": "module",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
-    }
-  },
-  "repository": "github:kiln-js/adapter-node",
-  "homepage": "https://kiln-js.vercel.app",
-  "files": [
-    "dist"
-  ],
-  "engines": {
-    "node": ">=18"
-  },
-  "scripts": {
-    "build": "node ../../scripts/build.mjs adapter-node",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0"
-  }
+    "name":  "@kiln-js/adapter-node",
+    "version":  "0.4.4",
+    "description":  "Node.js production server for the Kiln framework",
+    "license":  "MIT",
+    "type":  "module",
+    "exports":  {
+                    ".":  {
+                              "types":  "./dist/index.d.ts",
+                              "import":  "./dist/index.js"
+                          }
+                },
+    "files":  [
+                  "dist"
+              ],
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "scripts":  {
+                    "build":  "node ../../scripts/build.mjs adapter-node",
+                    "typecheck":  "tsc -p tsconfig.json --noEmit"
+                },
+    "devDependencies":  {
+                            "@types/node":  "^22.0.0"
+                        },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/kiln-js/adapter-node.git"
+                   },
+    "homepage":  "https://github.com/kiln-js/adapter-node#readme",
+    "bugs":  {
+                 "url":  "https://github.com/kiln-js/adapter-node/issues"
+             }
 }
